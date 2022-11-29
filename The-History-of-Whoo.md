@@ -21,3 +21,9 @@ After cleansing apply products
 
 
 ![](https://m.media-amazon.com/images/S/aplus-media/vc/fc010463-8dbb-43e9-98e4-d1b3517ac53f.__CR0,0,970,600_PT0_SX970_V1___.jpg)
+
+Gongjinhyang Intensive Nutritive Essence
+Lifting essence which delivers an enhanced firming effect to the sagging skin
+
+Promotes firming skin with an excellent nourishing effect
+Highly dense yet fast-absorbing formula
