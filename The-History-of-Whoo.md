@@ -32,3 +32,25 @@ Highly dense yet fast-absorbing formula
 
 
 ![](https://m.media-amazon.com/images/S/aplus-media/vc/b413dfc7-072e-4d76-83d6-ecf793ae1737.__CR0,0,970,600_PT0_SX970_V1___.jpg)
+
+Suggested Routine	Step 1	           Step 2	   Step 3	    Step 4	      Step 5
+Use	             Cleansing Foam	Cream Cleanser	Essence/Serum	Emulsion/Lotion	      Eye Cream
+
+Skin Benefit	
+
+step1: Cleansing Foam    Cleanses and removes impurites	
+step2: cream cleanser    Removes makeup while moisturizing the skin	
+step3: Essence/serum     Anti-aging, Elasticity	
+step4: Emulsion/Lotion   Nourishes and provides moisture	
+step5: Eye Cream         Improvement of fine lines and dark circles
+
+Product details
+
+Product Dimensions ‏ : ‎ 2.24 x 2.09 x 5.75 inches; 1.6 Ounces
+Manufacturer ‏ : ‎ THE HISTORY OF WHOO
+ASIN ‏ : ‎ B07LH5K2CV
+Country of Origin ‏ : ‎ Korea, Republic of
+Best Sellers Rank: #368,335 in Beauty & Personal Care ([See Top 100 in Beauty & Personal Care](https://www.amazon.com/gp/bestsellers/beauty/ref=pd_zg_ts_beauty))
+#6,091 in [Facial Serums](https://www.amazon.com/gp/bestsellers/beauty/7792528011/ref=pd_zg_hrsr_beauty)
+
+Customer Reviews:
