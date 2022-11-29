@@ -27,3 +27,5 @@ Lifting essence which delivers an enhanced firming effect to the sagging skin
 
 Promotes firming skin with an excellent nourishing effect
 Highly dense yet fast-absorbing formula
+
+![](https://m.media-amazon.com/images/S/aplus-media/vc/8406a17a-9904-4077-8247-c16767647089.__CR0,0,970,300_PT0_SX970_V1___.jpg)
