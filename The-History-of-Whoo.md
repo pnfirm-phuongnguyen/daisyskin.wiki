@@ -29,3 +29,6 @@ Promotes firming skin with an excellent nourishing effect
 Highly dense yet fast-absorbing formula
 
 ![](https://m.media-amazon.com/images/S/aplus-media/vc/8406a17a-9904-4077-8247-c16767647089.__CR0,0,970,300_PT0_SX970_V1___.jpg)
+
+
+![](https://m.media-amazon.com/images/S/aplus-media/vc/b413dfc7-072e-4d76-83d6-ecf793ae1737.__CR0,0,970,600_PT0_SX970_V1___.jpg)
