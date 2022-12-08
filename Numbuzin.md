@@ -1,0 +1,39 @@
+[AMAZON link](https://www.amazon.com/stores/page/22B334EA-14A2-48B9-BE1F-1ED08C9F5B32?ingress=0&visitId=4c78aab1-8c8b-4f70-a896-3d4a0ed1bb1c&ref_=aa_maas)
+
+[NUMBUZIN](https://numbuzin.shop/)
+
+[STYLEKOREAN](https://www.stylekorean.com/brands/496/numbuzin?T_Brand&utm_source=youtube&utm_medium=influencer&utm_campaign=numbuzin_220817&tag=numbuzin)
+
+* MASKS 
+-SHEET MASKS  
+
+1. [SHEET MASKS](https://www.stylekorean.com/brands/496/numbuzin/101010)
+1. [SHEET MASKS](https://numbuzin.shop/category/sheet-mask/96/)
+
+ * SLEEPING MASKS
+
+1. [SLEEPING MASK](https://www.stylekorean.com/shop/numbuzin-no.2-water-collagen-65-voluming-sheet-mask-4ea/1661236055/)
+1. [SLEEPING MASK](https://numbuzin.shop/product/no2-water-collagen-65-voluming-sheet-mask/149/category/96/display/1/)
+
+* PAD
+1. [PAD](https://www.stylekorean.com/brands/496/numbuzin/101030)
+1. [PAD](https://numbuzin.shop/category/toner-pad/116/)
+
+* MOISTURIZERS 
+* TONERS
+1. [TONER](https://numbuzin.shop/category/toner/67/)
+1. 
+-ESSENCES & SERUMS 
+-CREAMS 
+
+*CLEANSERS 
+-CLEANSING FOAMS
+-CLEANSING OIL & WATER 
+-EXFLOTIATORS 
+
+* SUNCREAM AND FLUIDS 
+
+* FACE MAKE UP 
+  MAKE UP BASE 
+
+
