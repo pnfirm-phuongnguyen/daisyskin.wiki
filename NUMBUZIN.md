@@ -22,8 +22,14 @@
 * MOISTURIZERS 
 * TONERS
 1. [TONER](https://numbuzin.shop/category/toner/67/)
-1. 
--ESSENCES & SERUMS 
+1. [TONER](https://www.stylekorean.com/brands/496/numbuzin/102010)
+
+* ESSENCES & SERUMS 
+1. [No.1 Glossy Essence Serum](https://numbuzin.shop/product/no1-glossy-essence-serum/93/category/68/display/1/)
+1. [No.2 Protein 43% Creamy Serum](https://numbuzin.shop/product/no2-protein-43-creamy-serum/155/category/68/display/1/)
+
+[Source  Happy Skin ](https://www.happyskin.vn/cac-thanh-phan-luon-duoc-coi-la-nang-tho-trong-my-pham-cao-cap)
+
 -CREAMS 
 
 *CLEANSERS 
