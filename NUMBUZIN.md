@@ -30,6 +30,7 @@
 1. [No.3 Skin Softening Serum](https://numbuzin.shop/product/no3-skin-softening-serum/86/category/68/display/1/)
 1. [No.4 Collagen 73% Pudding Serum](https://numbuzin.shop/product/no4-collagen-73-pudding-serum/95/category/68/display/1/)
 1. [No.5 Goodbye Blemish Serum](https://numbuzin.shop/product/no5-goodbye-blemish-serum/89/category/68/display/1/)
+1. [No.6 Deep Sleep Mask Serum](https://numbuzin.shop/product/no6-deep-sleep-mask-serum/96/category/68/display/1/)
 
 [Source  Happy Skin ](https://www.happyskin.vn/cac-thanh-phan-luon-duoc-coi-la-nang-tho-trong-my-pham-cao-cap)
 
